@@ -1,10 +1,14 @@
+"use client";
+
 import { BarChart3, Clapperboard, Users } from "lucide-react";
 import { ABOUT_CONTENT } from "@/data/portfolio";
+import { useT } from "@/i18n/LanguageProvider";
 import { Reveal } from "./Reveal";
 
 const PILLAR_ICONS = [BarChart3, Clapperboard, Users];
 
 export function AboutSection() {
+  const t = useT();
   return (
     <section
       id="about"
@@ -15,16 +19,16 @@ export function AboutSection() {
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-4">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0A3D7A]">
-                {ABOUT_CONTENT.eyebrow}
+                {t(ABOUT_CONTENT.eyebrow)}
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-                {ABOUT_CONTENT.headline}
+                {t(ABOUT_CONTENT.headline)}
               </h2>
             </div>
 
             <div className="space-y-5 text-base leading-relaxed text-slate-600 lg:col-span-8">
               {ABOUT_CONTENT.paragraphs.map((paragraph, idx) => (
-                <p key={idx}>{paragraph}</p>
+                <p key={idx}>{t(paragraph)}</p>
               ))}
             </div>
           </div>
@@ -40,10 +44,10 @@ export function AboutSection() {
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <h3 className="mt-5 text-lg font-semibold text-slate-900">
-                    {pillar.title}
+                    {t(pillar.title)}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                    {pillar.description}
+                    {t(pillar.description)}
                   </p>
                 </div>
               </Reveal>

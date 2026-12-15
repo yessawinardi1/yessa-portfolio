@@ -10,6 +10,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { PERSONAL_INFO } from "@/data/portfolio";
+import { useT } from "@/i18n/LanguageProvider";
 import { Reveal } from "./Reveal";
 
 function LinkedInIcon({ className }: { className?: string }) {
@@ -51,6 +52,7 @@ function InstagramIcon({ className }: { className?: string }) {
 }
 
 export function ContactSection() {
+  const t = useT();
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = async () => {
@@ -83,17 +85,16 @@ export function ContactSection() {
             <div className="relative grid gap-10 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-blue-200">
-                  Let&apos;s Connect
+                  {t("Let's Connect")}
                 </p>
                 <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-                  Ready to grow your brand&apos;s{" "}
+                  {t("Ready to grow your brand's")}{" "}
                   <span className="font-serif font-normal italic text-blue-200">
-                    digital presence?
+                    {t("digital presence?")}
                   </span>
                 </h2>
                 <p className="mt-4 max-w-xl text-sm leading-relaxed text-blue-100/90 sm:text-base">
-                  Open to digital marketing internships, content strategy roles,
-                  brand collaborations, and creative campaign opportunities.
+                  {t("Open to digital marketing internships, content strategy roles, brand collaborations, and creative campaign opportunities.")}
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -102,7 +103,7 @@ export function ContactSection() {
                     className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#0A3D7A] shadow-sm transition-all hover:bg-blue-50"
                   >
                     <Mail className="h-4 w-4" aria-hidden="true" />
-                    <span>Send an Email</span>
+                    <span>{t("Send an Email")}</span>
                   </a>
                   <button
                     type="button"
@@ -112,12 +113,12 @@ export function ContactSection() {
                     {copied ? (
                       <>
                         <Check className="h-4 w-4" aria-hidden="true" />
-                        <span>Email Copied</span>
+                        <span>{t("Email Copied")}</span>
                       </>
                     ) : (
                       <>
                         <Copy className="h-4 w-4" aria-hidden="true" />
-                        <span>Copy Email</span>
+                        <span>{t("Copy Email")}</span>
                       </>
                     )}
                   </button>
@@ -128,7 +129,7 @@ export function ContactSection() {
                     className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-3.5 text-sm font-medium text-blue-100 transition-colors hover:bg-white/10 hover:text-white"
                   >
                     <Download className="h-4 w-4" aria-hidden="true" />
-                    <span>Download CV</span>
+                    <span>{t("Download CV")}</span>
                   </a>
                 </div>
               </div>
@@ -190,7 +191,7 @@ export function ContactSection() {
                     </span>
                     <div className="min-w-0">
                       <p className="text-xs text-blue-200">
-                        Phone / WhatsApp
+                        {t("Phone / WhatsApp")}
                       </p>
                       <p className="truncate text-sm font-semibold text-white">
                         {PERSONAL_INFO.phoneDisplay}
@@ -232,9 +233,9 @@ export function ContactSection() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-200/80 pt-6 text-xs text-slate-500 sm:flex-row">
           <p>
-            &copy; 2026 {PERSONAL_INFO.name}. All rights reserved.
+            &copy; 2026 {PERSONAL_INFO.name}. {t("All rights reserved.")}
           </p>
-          <p>{PERSONAL_INFO.location}</p>
+          <p>{t(PERSONAL_INFO.location)}</p>
         </div>
       </div>
     </footer>

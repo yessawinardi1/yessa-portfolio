@@ -8,11 +8,13 @@ import {
   ORGANIZATION_EXPERIENCE,
   WORK_EXPERIENCE,
 } from "@/data/portfolio";
+import { useT } from "@/i18n/LanguageProvider";
 import { Reveal } from "./Reveal";
 
 type TabKey = "work" | "organization" | "community";
 
 function TimelineList({ items }: { items: ExperienceItem[] }) {
+  const t = useT();
   return (
     <div className="relative space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[11px] before:w-px before:bg-slate-200 sm:before:left-[15px]">
       {items.map((item) => (
@@ -28,15 +30,15 @@ function TimelineList({ items }: { items: ExperienceItem[] }) {
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
               <div>
                 <h3 className="text-lg font-bold text-slate-900">
-                  {item.role}
+                  {t(item.role)}
                 </h3>
                 <p className="mt-0.5 text-sm font-semibold text-[#0A3D7A]">
-                  {item.organization}
+                  {t(item.organization)}
                 </p>
-                <p className="text-xs text-slate-500">{item.location}</p>
+                <p className="text-xs text-slate-500">{t(item.location)}</p>
               </div>
               <span className="inline-flex w-fit shrink-0 items-center rounded-full bg-[#EEF4FC] px-3 py-1 text-xs font-semibold text-[#0A3D7A]">
-                {item.period}
+                {t(item.period)}
               </span>
             </div>
 
@@ -50,7 +52,7 @@ function TimelineList({ items }: { items: ExperienceItem[] }) {
                     aria-hidden="true"
                     className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400"
                   />
-                  <span>{bullet}</span>
+                  <span>{t(bullet)}</span>
                 </li>
               ))}
             </ul>
@@ -62,6 +64,7 @@ function TimelineList({ items }: { items: ExperienceItem[] }) {
 }
 
 export function ExperienceSection() {
+  const t = useT();
   const [activeTab, setActiveTab] = useState<TabKey>("work");
 
   return (
@@ -74,16 +77,16 @@ export function ExperienceSection() {
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0A3D7A]">
-                Experience &amp; Involvement
+                {t("Experience & Involvement")}
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-                Professional, academic, and organizational track record.
+                {t("Professional, academic, and organizational track record.")}
               </h2>
             </div>
 
             <div
               role="tablist"
-              aria-label="Experience categories"
+              aria-label={t("Experience categories")}
               className="inline-flex flex-wrap gap-2 rounded-2xl border border-slate-200 bg-white p-1.5"
             >
               <button
@@ -98,7 +101,7 @@ export function ExperienceSection() {
                 }`}
               >
                 <Briefcase className="h-4 w-4" aria-hidden="true" />
-                <span>Work &amp; Academic</span>
+                <span>{t("Work & Academic")}</span>
               </button>
               <button
                 type="button"
@@ -112,7 +115,7 @@ export function ExperienceSection() {
                 }`}
               >
                 <Users2 className="h-4 w-4" aria-hidden="true" />
-                <span>Organizations</span>
+                <span>{t("Organizations")}</span>
               </button>
               <button
                 type="button"
@@ -126,7 +129,7 @@ export function ExperienceSection() {
                 }`}
               >
                 <HeartHandshake className="h-4 w-4" aria-hidden="true" />
-                <span>Community Service</span>
+                <span>{t("Community Service")}</span>
               </button>
             </div>
           </div>
@@ -145,13 +148,13 @@ export function ExperienceSection() {
                   className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-[0_2px_10px_rgba(15,23,42,0.02)]"
                 >
                   <span className="inline-block rounded-full bg-[#EEF4FC] px-3 py-1 text-xs font-semibold text-[#0A3D7A]">
-                    {item.location}
+                    {t(item.location)}
                   </span>
                   <h3 className="mt-4 text-lg font-bold leading-snug text-slate-900">
-                    {item.title}
+                    {t(item.title)}
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
-                    {item.description}
+                    {t(item.description)}
                   </p>
                 </div>
               ))}

@@ -467,6 +467,18 @@ export const WORK_EXPERIENCE: ExperienceItem[] = [
 
 export const ORGANIZATION_EXPERIENCE: ExperienceItem[] = [
   {
+    role: "Runner",
+    organization: "KPU FAST (Forum Alumni Universitas Telkom) 2026",
+    location: "Telkom University, Bandung",
+    period: "Dec 2026",
+    type: "Organization",
+    bullets: [
+      "Managed participant check-in and registration workflows to ensure smooth crowd flow and accurate attendance tracking.",
+      "Captured real-time photo and video documentation of key event moments for post-event publication and social media recaps.",
+      "Coordinated on-site logistics and cross-division communication to maintain seamless event execution according to schedule.",
+    ],
+  },
+  {
     role: "Staff of Social Media Management (Digital Creative Media Dept.)",
     organization: "Generasi Baru Indonesia (GenBI) — Telkom University",
     location: "Bandung, Indonesia",

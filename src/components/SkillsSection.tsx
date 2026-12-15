@@ -1,8 +1,12 @@
+"use client";
+
 import { Award, CheckCircle2 } from "lucide-react";
 import { CERTIFICATIONS, SKILL_GROUPS } from "@/data/portfolio";
+import { useT } from "@/i18n/LanguageProvider";
 import { Reveal } from "./Reveal";
 
 export function SkillsSection() {
+  const t = useT();
   return (
     <section
       id="skills"
@@ -12,15 +16,13 @@ export function SkillsSection() {
         <Reveal>
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0A3D7A]">
-              Skills &amp; Expertise
+              {t("Skills & Expertise")}
             </p>
             <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-              Core competencies built through real campaigns and leadership.
+              {t("Core competencies built through real campaigns and leadership.")}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Organized by discipline—combining performance marketing, creative
-              content production, modern AI tools, and stakeholder
-              communication.
+              {t("Organized by discipline—combining performance marketing, creative content production, modern AI tools, and stakeholder communication.")}
             </p>
           </div>
         </Reveal>
@@ -30,9 +32,9 @@ export function SkillsSection() {
             <Reveal key={group.category} delayMs={idx * 70}>
               <div className="h-full rounded-2xl border border-slate-200/80 bg-white p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.02)]">
                 <h3 className="text-lg font-semibold text-slate-900">
-                  {group.category}
+                  {t(group.category)}
                 </h3>
-                <p className="mt-1 text-sm text-slate-500">{group.subtitle}</p>
+                <p className="mt-1 text-sm text-slate-500">{t(group.subtitle)}</p>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {group.items.map((item) => (
                     <span
@@ -43,7 +45,7 @@ export function SkillsSection() {
                         className="h-3.5 w-3.5 text-[#0A3D7A]"
                         aria-hidden="true"
                       />
-                      {item}
+                      {t(item)}
                     </span>
                   ))}
                 </div>
@@ -58,7 +60,7 @@ export function SkillsSection() {
             <div className="flex items-center gap-2.5">
               <Award className="h-5 w-5 text-[#0A3D7A]" aria-hidden="true" />
               <h3 className="text-base font-semibold text-slate-900 sm:text-lg">
-                Licenses &amp; Professional Certifications
+                {t("Licenses & Professional Certifications")}
               </h3>
             </div>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -71,10 +73,10 @@ export function SkillsSection() {
                     {cert.year}
                   </span>
                   <p className="mt-2.5 text-sm font-semibold leading-snug text-slate-900">
-                    {cert.title}
+                    {t(cert.title)}
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-slate-500">
-                    {cert.issuer}
+                    {t(cert.issuer)}
                   </p>
                 </div>
               ))}

@@ -49,3 +49,13 @@ html {
     transition: none;
   }
 }
+
+.hero-particles {
+  mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
+
+.hero-particles canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

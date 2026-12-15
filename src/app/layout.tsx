@@ -30,7 +30,6 @@ export const metadata: Metadata = {
     "Portfolio",
     "Auto2000",
     "GenBI",
-    "KPU FAST 2026",
   ],
   authors: [{ name: "Yessa Fazrya Winardi" }],
   openGraph: {

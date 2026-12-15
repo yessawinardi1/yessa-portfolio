@@ -465,18 +465,6 @@ export const WORK_EXPERIENCE: ExperienceItem[] = [
 
 export const ORGANIZATION_EXPERIENCE: ExperienceItem[] = [
   {
-    role: "Runner",
-    organization: "KPU FAST (Forum Alumni Universitas Telkom) 2026",
-    location: "Telkom University, Bandung",
-    period: "Dec 2026",
-    type: "Organization",
-    bullets: [
-      "Managed participant check-in and registration workflows to ensure smooth crowd flow and accurate attendance tracking.",
-      "Captured real-time photo and video documentation of key event moments for post-event publication and social media recaps.",
-      "Coordinated on-site logistics and cross-division communication to keep event execution on schedule.",
-    ],
-  },
-  {
     role: "Staff of Social Media Management (Digital Creative Media Dept.)",
     organization: "Generasi Baru Indonesia (GenBI) — Telkom University",
     location: "Bandung, Indonesia",
@@ -544,37 +532,6 @@ export const COMMUNITY_SERVICE = [
       "Designed and executed a local cultural event to promote village products and drive community sales growth.",
   },
 ];
-
-export const KPU_FAST_FEATURE = {
-  eyebrow: "Featured Organizational Moment",
-  eventName: "KPU FAST 2026",
-  fullTitle: "Forum Alumni Universitas Telkom (FAST)",
-  role: "Runner",
-  period: "December 2026",
-  location: "Telkom University, Bandung",
-  image: "/images/kpu-fast-2026.jpg",
-  imageAlt:
-    "Yessa Fazrya Winardi with the organizing committee at KPU FAST 2026, Forum Alumni Universitas Telkom",
-  summary:
-    "Part of the on-ground operations team for KPU FAST 2026 at Telkom University—an alumni forum event supported by Telkom Indonesia and its subsidiaries. Working across registration, live documentation, and cross-division coordination reinforced my ability to execute calmly in high-tempo institutional environments.",
-  contributions: [
-    {
-      title: "Registration & Crowd Flow",
-      description:
-        "Managed participant check-in and registration workflows to ensure smooth guest arrival and accurate attendance tracking.",
-    },
-    {
-      title: "Real-Time Event Documentation",
-      description:
-        "Captured live photo and video coverage of key moments to support post-event publication and social media recaps.",
-    },
-    {
-      title: "Cross-Division Logistics",
-      description:
-        "Coordinated on-site logistics and rapid communication between divisions to keep the event rundown on schedule.",
-    },
-  ],
-};
 
 export const EDUCATION = [
   {

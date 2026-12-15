@@ -9,7 +9,6 @@ const NAV_LINKS = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
-  { href: "#kpu-fast-2026", label: "KPU FAST 2026" },
   { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
 ];

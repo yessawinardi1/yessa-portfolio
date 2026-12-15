@@ -32,7 +32,7 @@ export function HeroSection() {
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#0A3D7A]/15 bg-[#EEF4FC] px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#0A3D7A]">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{t("Bank Indonesia Scholarship Awardee · Telkom University")}</span>
+              <span>{t(PERSONAL_INFO.badge)}</span>
             </div>
 
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
@@ -101,7 +101,7 @@ export function HeroSection() {
                       {PERSONAL_INFO.name}
                     </p>
                     <p className="text-xs text-slate-500">
-                      {t("S1 Business Administration · Telkom University")}
+                      {t(PERSONAL_INFO.portraitCaption)}
                     </p>
                   </div>
                   <span className="rounded-full bg-[#EEF4FC] px-2.5 py-1 text-[11px] font-semibold text-[#0A3D7A]">

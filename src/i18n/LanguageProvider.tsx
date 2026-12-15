@@ -7,7 +7,8 @@ import {
   useEffect,
   useSyncExternalStore,
 } from "react";
-import { ID_TRANSLATIONS } from "./id";
+import { CONTENT_TRANSLATIONS } from "@/data/portfolio";
+import { ID_UI_TRANSLATIONS } from "./id";
 
 export type Language = "en" | "id";
 
@@ -48,7 +49,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const language = useSyncExternalStore<Language>(
     subscribe,
     readLanguage,
-    () => "en"
+    () => "en",
   );
 
   const setLanguage = useCallback((next: Language) => {
@@ -62,8 +63,10 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   const t = useCallback(
     (text: string) =>
-      language === "id" ? (ID_TRANSLATIONS[text] ?? text) : text,
-    [language]
+      language === "id"
+        ? (CONTENT_TRANSLATIONS[text] ?? ID_UI_TRANSLATIONS[text] ?? text)
+        : text,
+    [language],
   );
 
   useEffect(() => {

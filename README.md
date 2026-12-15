@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Mengedit konten
+
+Seluruh konten portofolio ada di `content/portfolio.json`. Halaman `/admin/` mengedit file itu dan mengunggah gambar/CV ke `public/` lewat GitHub API, memakai fine-grained personal access token milik pemilik repo (izin **Contents: Read and write**, hanya untuk repo ini). Setiap penyimpanan menjadi satu commit di `main`, lalu workflow GitHub Pages membangun ulang situs.
+
+Token tidak disimpan di repo atau di hasil build. Halaman admin tidak ditautkan dari portofolio publik.

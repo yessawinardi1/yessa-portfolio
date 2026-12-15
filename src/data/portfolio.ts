@@ -1,3 +1,5 @@
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const PERSONAL_INFO = {
   name: "Yessa Fazrya Winardi",
   shortName: "Yessa Winardi",
@@ -13,8 +15,8 @@ export const PERSONAL_INFO = {
   linkedinHandle: "linkedin.com/in/yessa-winardi-15016924b",
   instagramUrl: "https://www.instagram.com/yessawinardi1",
   instagramHandle: "@yessawinardi1",
-  cvUrl: "/docs/CV-Yessa-Fazrya-Winardi.pdf",
-  portraitUrl: "/images/hero-portrait.jpg",
+  cvUrl: BASE_PATH + "/docs/CV-Yessa-Fazrya-Winardi.pdf",
+  portraitUrl: BASE_PATH + "/images/hero-portrait.jpg",
 };
 
 export const HERO_METRICS = [
@@ -190,18 +192,18 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       "CapCut",
       "KOL Coordination",
     ],
-    image: "/images/auto2000-insights.png",
+    image: BASE_PATH + "/images/auto2000-insights.png",
     gallery: [
       {
-        src: "/images/auto2000-insights.png",
+        src: BASE_PATH + "/images/auto2000-insights.png",
         caption: "Auto2000 Instagram 90-day Insights: 1.53M+ views & 4,521 profile visits",
       },
       {
-        src: "/images/auto2000-reel-1.jpg",
+        src: BASE_PATH + "/images/auto2000-reel-1.jpg",
         caption: "Auto2000 Soekarno-Hatta Instagram Reel production",
       },
       {
-        src: "/images/auto2000-reel-2.jpg",
+        src: BASE_PATH + "/images/auto2000-reel-2.jpg",
         caption: "Automotive storytelling & promotional Reel",
       },
     ],
@@ -230,10 +232,10 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     ],
     metrics: ["1st Place Winner", "End-to-End Solo Production"],
     tools: ["Storyboarding", "Videography", "CapCut", "Creative Direction"],
-    image: "/images/auto2000-award.jpg",
+    image: BASE_PATH + "/images/auto2000-award.jpg",
     gallery: [
       {
-        src: "/images/auto2000-award.jpg",
+        src: BASE_PATH + "/images/auto2000-award.jpg",
         caption: '1st Place Winner Announcement — "Hangat Bersama" (Auto2000 Bandung Soekarno-Hatta)',
       },
     ],
@@ -252,18 +254,18 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     ],
     metrics: ["AI Poster & Animation Suite", "Brand Partnership Assets"],
     tools: ["Generative AI", "Runway", "Canva", "Copywriting"],
-    image: "/images/kolab-sorgum-anim.png",
+    image: BASE_PATH + "/images/kolab-sorgum-anim.png",
     gallery: [
       {
-        src: "/images/kolab-sorgum-poster.png",
+        src: BASE_PATH + "/images/kolab-sorgum-poster.png",
         caption: "Kampung Sorgum AI Campaign Poster — Local mission with global impact",
       },
       {
-        src: "/images/kolab-sorgum-bowl.png",
+        src: BASE_PATH + "/images/kolab-sorgum-bowl.png",
         caption: "Overnight Sorgum Bowl AI Visual Poster",
       },
       {
-        src: "/images/kolab-sorgum-anim.png",
+        src: BASE_PATH + "/images/kolab-sorgum-anim.png",
         caption: "AI-generated sorghum mascot & educational animation scene",
       },
     ],
@@ -289,14 +291,14 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     ],
     metrics: ["Official BI Community", "On-Camera Talent & Live Reporter"],
     tools: ["Instagram", "Content Calendar", "Live Reporting", "CapCut"],
-    image: "/images/genbi-social-1.jpg",
+    image: BASE_PATH + "/images/genbi-social-1.jpg",
     gallery: [
       {
-        src: "/images/genbi-social-1.jpg",
+        src: BASE_PATH + "/images/genbi-social-1.jpg",
         caption: "GenBI Telkom University financial literacy reel (on-camera talent)",
       },
       {
-        src: "/images/genbi-social-2.jpg",
+        src: BASE_PATH + "/images/genbi-social-2.jpg",
         caption: "GenBI The Xplorer 2026 Goes to MUBI & IDX coverage",
       },
     ],
@@ -316,14 +318,14 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     ],
     metrics: ["Daily Posting Cadence", "20.8K+ Likes (@warmingupid)"],
     tools: ["TikTok", "Meta Ads", "TikTok Ads", "Trend Research", "CapCut"],
-    image: "/images/warmingup-tiktok.jpg",
+    image: BASE_PATH + "/images/warmingup-tiktok.jpg",
     gallery: [
       {
-        src: "/images/warmingup-tiktok.jpg",
+        src: BASE_PATH + "/images/warmingup-tiktok.jpg",
         caption: "@warmingupid TikTok content featuring campus storytelling",
       },
       {
-        src: "/images/yeluzi-tiktok.png",
+        src: BASE_PATH + "/images/yeluzi-tiktok.png",
         caption: "@yeluziclothing.official TikTok brand account",
       },
     ],
@@ -348,22 +350,22 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     ],
     metrics: ["Infographics & Social Feeds", "Visual Communication"],
     tools: ["Canva", "Visual Hierarchy", "Copywriting", "Social Design"],
-    image: "/images/poster-mydifabel.png",
+    image: BASE_PATH + "/images/poster-mydifabel.png",
     gallery: [
       {
-        src: "/images/poster-mydifabel.png",
+        src: BASE_PATH + "/images/poster-mydifabel.png",
         caption: "My Difabel — Competition Infographic Poster (Tim Phoenix)",
       },
       {
-        src: "/images/poster-5r.png",
+        src: BASE_PATH + "/images/poster-5r.png",
         caption: "Ayo Kelola Sampahmu dengan 5R — Educational Sustainability Poster",
       },
       {
-        src: "/images/feed-sorgumology-1.png",
+        src: BASE_PATH + "/images/feed-sorgumology-1.png",
         caption: "Sorgumology Instagram Feed — Benefits of Sorghum",
       },
       {
-        src: "/images/feed-sorgumology-2.png",
+        src: BASE_PATH + "/images/feed-sorgumology-2.png",
         caption: "Sorgumology Instagram Feed — Zero-Waste Crop Education",
       },
     ],
@@ -575,7 +577,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     year: "2026",
     description:
       'Won 1st Place nationally as Solo Content Creator for Auto2000 Bandung Soekarno-Hatta\'s entry "Hangat Bersama", managing concept to final edit.',
-    certificateImage: "/images/auto2000-award.jpg",
+    certificateImage: BASE_PATH + "/images/auto2000-award.jpg",
   },
   {
     title: "Incentive Grant Recipient — PKM-GFT",
@@ -583,7 +585,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     year: "2024",
     description:
       'Awarded national incentive funding for the collaborative multidisciplinary proposal "Micropolis: Futuristic Mountain City Based on Renewable Energy & Alternative Food for Climate Change 2050".',
-    certificateImage: "/images/cert-pkmgft.jpg",
+    certificateImage: BASE_PATH + "/images/cert-pkmgft.jpg",
     externalUrl:
       "https://drive.google.com/file/d/1Q8DSj4Dj6EbuL4NWADHL5esVC6iKvX1E/view?usp=sharing",
   },
@@ -593,7 +595,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     year: "2024",
     description:
       'Reached Top 10 Finalist with Team Ecocraft Pans presenting "MEALSMILIH: Eco-Friendly Daily Catering with Edible Spoons" under sustainability innovation.',
-    certificateImage: "/images/cert-cobisma.jpg",
+    certificateImage: BASE_PATH + "/images/cert-cobisma.jpg",
     externalUrl:
       "https://drive.google.com/file/d/1Cz8TEIdl2sVwwFjQgD323i2nUVWIWYdM/view?usp=sharing",
   },

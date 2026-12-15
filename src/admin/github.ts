@@ -31,6 +31,8 @@ async function request<T>(
 ): Promise<T> {
   const response = await fetch(`https://api.github.com${path}`, {
     ...init,
+    // GitHub marks GET responses cacheable for 60s; a stale branch head breaks the next save.
+    cache: "no-store",
     headers: {
       Accept: accept,
       Authorization: `Bearer ${token}`,
